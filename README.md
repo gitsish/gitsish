@@ -1,8 +1,9 @@
 ✨ About Me
-
-🚀 B.Tech Computer Science (Data Science) student passionate about building solutions at the intersection of Cloud, Networking, AI/ML, and Generative AI.
-🔍 Hands-on experience with RAG pipelines, cloud deployments (Azure/AWS), and scalable full-stack/ML projects.
-💡 Interested in AI-powered systems, cloud infrastructure, and applied research that solve real-world problems.
+<br>
+<br>
+🚀 B.Tech Computer Science (Data Science) student passionate about building solutions at the intersection of Cloud, Networking, AI/ML, and Generative AI.<br>
+🔍 Hands-on experience with RAG pipelines, cloud deployments (Azure/AWS), and scalable full-stack/ML projects.<br>
+💡 Interested in AI-powered systems, cloud infrastructure, and applied research that solve real-world problems.<br>
 📈 Active in competitive programming, hackathons, and open-source contributions, always eager to learn and collaborate.<br>
 
 ## 🌐 Socials:
