@@ -1,6 +1,9 @@
-# 💫 About Me:
-Data Science,Generative Ai,Cloud,AI/ML,RAG<br>
+✨ About Me
 
+🚀 B.Tech Computer Science (Data Science) student passionate about building solutions at the intersection of Cloud, Networking, AI/ML, and Generative AI.
+🔍 Hands-on experience with RAG pipelines, cloud deployments (Azure/AWS), and scalable full-stack/ML projects.
+💡 Interested in AI-powered systems, cloud infrastructure, and applied research that solve real-world problems.
+📈 Active in competitive programming, hackathons, and open-source contributions, always eager to learn and collaborate.<br>
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/aaisha-sultana-guduru-877b21302/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:gaaisha05@gmail.com) 
